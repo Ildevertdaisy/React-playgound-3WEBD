@@ -1,0 +1,19 @@
+*, ::after, ::before {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height : 100%;
+    background-color: #f7f134;
+}
+
+main {
+    display: flex;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    padding-top: 1.2rem;
+    gap: 4px;
+    flex-wrap:wrap;
+}
